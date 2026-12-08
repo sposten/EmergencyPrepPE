@@ -148,8 +148,9 @@ def fig_generator():
     ax.add_patch(FancyArrowPatch((90, 32), (98, 32), arrowstyle="-|>", mutation_scale=14, color=MUTED, lw=1.5))
     ax.text(95, 22, "exhaust\npoints AWAY", ha="center", fontsize=9, color=MUTED)
     # cord
-    ax.plot([84, 84, 34.5], [37, 54, 54], color=AMBER, lw=2.5)
-    ax.text(67, 49, "heavy-duty outdoor cord (never into a wall outlet)", ha="center", fontsize=9, color=AMBER)
+    ax.plot([84, 84, 34], [37, 47.5, 47.5], color=AMBER, lw=2.5)
+    ax.add_patch(Circle((34, 47.5), 0.9, fc=AMBER, ec=AMBER))
+    ax.text(62, 50, "heavy-duty outdoor cord (never into a wall outlet)", ha="center", fontsize=9, color=AMBER)
     ax.text(80, 18, "dry, level,\nopen air", ha="center", fontsize=9, color=GREEN)
     ax.set_ylim(0, H)
     save(fig, "fig04_generator_placement.svg")
@@ -217,7 +218,7 @@ def fig_warm_room():
     ax.add_patch(Rectangle((40.8, 4.8), 26.4, 24.4, fc=SOFT_AMBER, ec=AMBER, lw=2))
     ax.text(54, 25, "WARM ROOM", ha="center", fontsize=11, fontweight="bold", color=AMBER)
     ax.text(54, 9, "interior, few windows,\neveryone + pets,\nmattresses on floor,\nhats + sleeping bags", ha="center", fontsize=9)
-    ax.text(22, 46, "Closed-off rooms\n(doors shut,\ncurtains closed)", ha="center", fontsize=10, color=MUTED)
+    ax.text(22, 46, "Closed-off rooms\n(doors shut)", ha="center", fontsize=10, color=MUTED)
     ax.text(82, 46, "Closed-off\nroom", ha="center", fontsize=10, color=MUTED)
     ax.text(54, 44, "Kitchen\n(no oven or\nstove for heat)", ha="center", fontsize=9.5, color=RED)
     # towel at door
@@ -225,10 +226,10 @@ def fig_warm_room():
     ax.text(30, 33, "towel along\nthe door gap", ha="center", fontsize=9, color=BLUE)
     ax.add_patch(FancyArrowPatch((36, 32), (45, 29.6), arrowstyle="-|>", mutation_scale=10, color=BLUE))
     # CO alarm
-    ax.add_patch(Circle((64, 8), 1.6, fc=RED, ec=RED))
+    ax.add_patch(Circle((64.5, 21.5), 1.6, fc=RED, ec=RED))
     ax.text(72, 12, "battery CO alarm\nin the warm room", ha="left", fontsize=9, color=RED)
-    ax.add_patch(FancyArrowPatch((71.5, 13), (65.6, 8.6), arrowstyle="-|>", mutation_scale=10, color=RED))
-    ax.text(22, 12, "Sunny windows: open\ncurtains by day,\nclose at dusk", ha="center", fontsize=9, color=GREEN)
+    ax.add_patch(FancyArrowPatch((71.5, 14.5), (65.8, 20.3), arrowstyle="-|>", mutation_scale=10, color=RED))
+    ax.text(22, 12, "Curtains: open on\nsunny windows by day,\nclosed everywhere at dusk", ha="center", fontsize=9, color=GREEN)
     save(fig, "fig07_warm_room.svg")
 
 

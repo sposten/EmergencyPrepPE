@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-07T20:14:24.786487</dc:date>
+    <dc:date>2026-12-08T00:54:02.922975</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -35,7 +35,7 @@ L 138.967191 177.51168
 L 138.967191 162.87552 
 L 36.514071 162.87552 
 z
-" clip-path="url(#p2a78cf6933)" style="fill: #2563eb; opacity: 0.35; stroke: #2563eb; stroke-linejoin: miter"/>
+" clip-path="url(#pbe6062a92c)" style="fill: #2563eb; opacity: 0.35; stroke: #2563eb; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 157.262391 177.51168 
@@ -43,7 +43,7 @@ L 259.715511 177.51168
 L 259.715511 148.23936 
 L 157.262391 148.23936 
 z
-" clip-path="url(#p2a78cf6933)" style="fill: #2563eb; opacity: 0.35; stroke: #2563eb; stroke-linejoin: miter"/>
+" clip-path="url(#pbe6062a92c)" style="fill: #2563eb; opacity: 0.35; stroke: #2563eb; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 278.010711 177.51168 
@@ -51,12 +51,12 @@ L 380.463831 177.51168
 L 380.463831 118.96704 
 L 278.010711 118.96704 
 z
-" clip-path="url(#p2a78cf6933)" style="fill: #2563eb; opacity: 0.35; stroke: #2563eb; stroke-linejoin: miter"/>
+" clip-path="url(#pbe6062a92c)" style="fill: #2563eb; opacity: 0.35; stroke: #2563eb; stroke-linejoin: miter"/>
    </g>
    <g id="line2d_1">
     <path d="M 32.855031 177.51168 
 L 398.759031 177.51168 
-" clip-path="url(#p2a78cf6933)" style="fill: none; stroke: #0f172a; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#pbe6062a92c)" style="fill: none; stroke: #0f172a; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="patch_5">
     <path d="M 144.455751 174.396182 
@@ -126,7 +126,7 @@ L 388.152391 126.483415
   </g>
  </g>
  <defs>
-  <clipPath id="p2a78cf6933">
+  <clipPath id="pbe6062a92c">
    <rect x="32.855031" y="7.2" width="365.904" height="199.584"/>
   </clipPath>
  </defs>

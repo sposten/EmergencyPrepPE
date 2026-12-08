@@ -1599,7 +1599,7 @@ Print this, tape it inside a closet door, and fill in the blanks. Section number
 |---|---|
 | Water per person per day | 1 gallon (more in heat, for kids, nursing, illness) |
 | Replace self-filled water | Every 6 months |
-| Boil | Rolling boil 1 minute; 3 minutes at high elevation |
+| Boil | Rolling boil 1 minute; 3 minutes above 6,500 ft (CDC; 5,000 ft per EPA) |
 | Bleach, 5%–9% (CDC) / 6% (EPA) | 8 drops per gallon, wait 30 min (double if cloudy, colored or cold) |
 | Bleach, 8.25% (EPA) | 6 drops per gallon, wait 30 min (double if cloudy, colored or cold) |
 | Fridge, door closed | About 4 hours cold |
