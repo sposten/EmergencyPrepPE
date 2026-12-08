@@ -1668,6 +1668,7 @@ Refill prescriptions · fill gas tank · charge everything · freeze water jugs 
 
 ### F
 - **FCC (Federal Communications Commission):** the federal agency that regulates radio, including WEA and GMRS licenses.
+- **FDA (Food and Drug Administration):** the federal agency that regulates medications and medical devices, including emergency insulin storage guidance.
 - **FEMA (Federal Emergency Management Agency):** the federal agency that coordinates disaster preparedness, response and recovery.
 - **First in, first out:** rotating supplies so the oldest gets used first.
 - **Flash flood:** fast-rising flooding, often within hours of heavy rain.
@@ -1743,6 +1744,8 @@ Refill prescriptions · fill gas tank · charge everything · freeze water jugs 
 - **Two-factor authentication:** a second sign-in check, such as a code, in addition to your password.
 
 ### U
+- **UL / ETL:** independent product-safety certification marks (Underwriters Laboratories and Intertek) to look for on appliances such as box fans used in DIY air cleaners.
+- **USDA (US Department of Agriculture):** the federal agency whose Food Safety and Inspection Service (FSIS) sets power-outage food safety rules.
 - **USFA (US Fire Administration):** the FEMA agency focused on fire prevention and safety.
 - **USGS (US Geological Survey):** the federal science agency for earthquakes, maps and water.
 
