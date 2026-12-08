@@ -1486,7 +1486,7 @@ EPA says drying water-damaged areas and items within **24 to 48 hours** usually 
 | Utility demands payment by gift card or crypto | Hang up; call the number on your bill |
 | A brand-new charity for this disaster | Give to established organizations you look up yourself |
 
-Report disaster fraud to FEMA's Disaster Fraud Hotline (866-720-5721) and impersonation scams to the FTC at ReportFraud.ftc.gov.
+Report FEMA-related disaster fraud to the DHS Office of Inspector General Hotline (1-800-323-8603 or oig.dhs.gov/hotline) or FEMA's fraud email (StopFEMAFraud@fema.dhs.gov), and report impersonation scams to the FTC at ReportFraud.ftc.gov. (DOJ's former National Center for Disaster Fraud hotline, 866-720-5721, closed in March 2026; justice.gov/disaster-fraud lists current reporting agencies.)
 
 ---
 
