@@ -1697,7 +1697,7 @@ Refill prescriptions · fill gas tank · charge everything · freeze water jugs 
 - **Loss of use / additional living expenses:** insurance coverage for extra costs when your home is unlivable.
 
 ### M
-- **mAh (milliamp-hour):** a battery capacity unit; multiply by voltage to get watt-hours.
+- **mAh (milliamp-hour):** a battery capacity unit; multiply by voltage and divide by 1,000 to get watt-hours.
 - **Medical ID:** a phone feature showing medical info and emergency contacts from the lock screen.
 - **Medical Reserve Corps:** volunteers with health training who support local public health and emergencies.
 - **MERV (Minimum Efficiency Reporting Value):** a filter rating; MERV 13 is suggested for DIY smoke air cleaners.
