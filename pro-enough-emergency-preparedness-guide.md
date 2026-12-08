@@ -1336,7 +1336,7 @@ Power comes back to Linden Street at 2:15 p.m. on Day 5, about 82 hours after it
 #### Day 5: Coming home
 
 - **Power restored:** Priya returns with Biscuit. The lamp she left on is lit. The furnace is running. She plugs electronics back in one at a time (§21).
-- **Food triage:** the freezer read 31 °F when she left, but she can't know what happened after that, so she checks item by item. Items that still have ice crystals or are at 40 °F or below are fine to keep (§21). The things that have fully thawed and feel warm go: when in doubt, throw it out. Pantry food is untouched. Total loss: about a week of groceries, much less than it would have been without the water jugs.
+- **Food triage:** the freezer read 31 °F when she left, but she can't know what happened after that, so she checks item by item. Items that still have ice crystals or are at 40 °F or below are fine to keep (§21). The things that have fully thawed and are above 40 °F (even if they still feel cool) or where she can't tell go: when in doubt, throw it out. Pantry food is untouched. Total loss: about a week of groceries, much less than it would have been without the water jugs.
 - **Jo** comes home after four days of double shifts, exhausted. **Marcus** returns from Dana's.
 
 #### Day 6: The pipe
