@@ -607,7 +607,7 @@ If the tap water is unsafe (a **boil-water advisory**) or you're using water of 
 | Method | How | Notes |
 |---|---|---|
 | **Boiling** (best) | Bring to a **rolling boil for 1 minute**; at high elevation, boil for 3 minutes. Let cool. | CDC uses 6,500 ft (about 2,000 m) as the high-elevation threshold; EPA's emergency guidance uses 5,000 ft. If you're between, boil 3 minutes. Filter cloudy water through a clean cloth or coffee filter and let it settle first. |
-| **Unscented household bleach** | For bleach that's 6% sodium hypochlorite: **8 drops per gallon**. For 8.25%: **6 drops per gallon**. Stir and wait **30 minutes**. | Double the dose if the water is cloudy, colored or very cold. The water should have a slight chlorine smell; if not, repeat the dose and wait 15 more minutes. Use regular, unscented bleach without added cleaners, and fresh (less than a year old). |
+| **Unscented household bleach** | CDC recommends **8 drops per gallon** for regular unscented bleach with **5% to 9%** sodium hypochlorite (which covers modern 7.5% bottles). EPA's table lists **8 drops** for 6% and **6 drops** for 8.25%. Stir and wait **30 minutes**. | Double the dose if the water is cloudy, colored or very cold. The water should have a slight chlorine smell; if not, repeat the dose and wait 15 more minutes—if it still doesn't smell of chlorine, discard it and find another water source. Use regular, unscented bleach without added cleaners, and fresh (less than a year old). |
 | **Disinfection tablets** | Follow the label exactly | Contact times vary with the product and the water temperature. |
 
 Boiling and bleach kill germs but do **not** remove chemicals, fuel or heavy metals. If your water might be contaminated with chemicals (floodwater, a spill), don't drink it; use bottled water and follow local health department instructions.
@@ -1600,8 +1600,8 @@ Print this, tape it inside a closet door, and fill in the blanks. Section number
 | Water per person per day | 1 gallon (more in heat, for kids, nursing, illness) |
 | Replace self-filled water | Every 6 months |
 | Boil | Rolling boil 1 minute; 3 minutes at high elevation |
-| Bleach, 6% | 8 drops per gallon, wait 30 min (double if cloudy or cold) |
-| Bleach, 8.25% | 6 drops per gallon, wait 30 min (double if cloudy or cold) |
+| Bleach, 5%–9% (CDC) / 6% (EPA) | 8 drops per gallon, wait 30 min (double if cloudy, colored or cold) |
+| Bleach, 8.25% (EPA) | 6 drops per gallon, wait 30 min (double if cloudy, colored or cold) |
 | Fridge, door closed | About 4 hours cold |
 | Freezer, full / half-full | About 48 / 24 hours |
 | Safe temperatures | Fridge ≤ 40 °F; freezer ≤ 0 °F |
