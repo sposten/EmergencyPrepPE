@@ -1331,7 +1331,7 @@ flowchart TD
 
 ### 31. The Recovery Week
 
-Power comes back to Linden Street at 2:15 p.m. on Day 5, about 82 hours after it went out. Getting the lights back on is not the end. The week after an outage is its own little project, and it's where a lot of avoidable money and health problems happen.
+Power comes back to Linden Street at 2:15 p.m. on Day 5, about 106 hours after it went out. Getting the lights back on is not the end. The week after an outage is its own little project, and it's where a lot of avoidable money and health problems happen.
 
 #### Day 5: Coming home
 
