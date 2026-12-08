@@ -1225,7 +1225,7 @@ Freezing rain starts around 9 p.m. Thursday. All night there are cracks and boom
 
 At daylight, the street looks like it's been dipped in glass. The big maple has dropped a limb across the side yard, and a **power line is down** across the sidewalk near the corner, partly hidden by ice and branches.
 
-Marcus's instinct is to go clear the sidewalk. Priya's instinct (backed by every utility safety page they've read) wins: **assume every downed line is energized**, stay well back (utilities commonly say at least 30 feet, and that the ground around it can be energized too, especially when wet), don't touch anything in contact with it, and **call 911 and the utility**. She does both, then texts the neighbors' group chat: "Downed line at Linden & 4th, stay away, reported to 911 and the utility." Two people reply that they were about to walk their dogs that way.
+Marcus's instinct is to go clear the sidewalk. Priya's instinct (backed by every utility safety page they've read) wins: **assume every downed line is energized**, stay well back (the Electrical Safety Foundation International recommends at least 35 feet—about a school bus length—and much farther for high-voltage transmission lines, because the ground around a downed line can be energized up to 35 feet away, especially when wet), don't touch anything in contact with it, and **call 911 and the utility**. She does both, then texts the neighbors' group chat: "Downed line at Linden & 4th, stay away, reported to 911 and the utility." Two people reply that they were about to walk their dogs that way.
 
 > [!WARNING]
 > **Downed lines don't always spark or hum.** A line lying quietly on ice can still be live, and so can a fence, puddle or car it touches. If a line falls on your car while you're in it, stay inside unless there's a fire, and call 911.
@@ -1578,7 +1578,7 @@ Print this, tape it inside a closet door, and fill in the blanks. Section number
 | Heat in an outage | Never the oven, stove, grill or camp stove; warm room, layers | 20, 22 |
 | CO alarm sounds | Everyone out, call 911, stay out until cleared | 20 |
 | Fire | Get out, stay out, call 911 from outside; two ways out of every room | 19 |
-| Downed power line | Assume live; stay at least 30 ft away, farther if you can; call 911 and the utility | 28 |
+| Downed power line | Assume live; stay at least 35 ft away (farther for high-voltage lines); call 911 and the utility | 28 |
 | Floodwater | Turn Around, Don't Drown; never drive or walk through it | 24 |
 | Tornado warning | Lowest floor, interior room, no windows; cover head | 24 |
 | Earthquake | Drop, Cover, and Hold On | 24 |
