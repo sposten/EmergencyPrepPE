@@ -1612,7 +1612,7 @@ Print this, tape it inside a closet door, and fill in the blanks. Section number
 
 | Task | Done? |
 |---|---|
-| Test smoke and CO alarms; check dates (smoke: replace at 10 years) | |
+| Check smoke and CO alarm batteries and dates (test **monthly**; replace smoke alarms at 10 years, CO alarms per manufacturer—typically 5–7 years, or 5 years per CDC if unspecified) | |
 | Fire drill, once at night | |
 | Rotate water and food; replace expired meds and batteries | |
 | Update contacts, meds lists, plan page | |
