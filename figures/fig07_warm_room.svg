@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="380.304pt" height="236.16pt" viewBox="0 0 380.304 236.16" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-07T20:14:24.795628</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 236.16 
+L 380.304 236.16 
+L 380.304 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 21.83616 214.32384 
+L 358.46784 214.32384 
+L 358.46784 24.05376 
+L 21.83616 24.05376 
+z
+" clip-path="url(#pfd9a0c1818)" style="fill: #ffffff; stroke: #0f172a; stroke-width: 2.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 156.488832 211.396608 
+L 253.087488 211.396608 
+L 253.087488 122.116032 
+L 156.488832 122.116032 
+z
+" clip-path="url(#pfd9a0c1818)" style="fill: #fffbeb; stroke: #d97706; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 140.859032 112.386344 
+Q 155.391128 116.26157 168.84294 119.84872 
+" clip-path="url(#pfd9a0c1818)" style="fill: none; stroke: #2563eb; stroke-linecap: round"/>
+    <path d="M 165.493325 116.885599 
+L 168.84294 119.84872 
+L 164.462675 120.750539 
+z
+" clip-path="url(#pfd9a0c1818)" style="fill: #2563eb; stroke: #2563eb; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 241.37856 205.542144 
+C 242.931182 205.542144 244.420422 204.925281 245.518291 203.827411 
+C 246.616161 202.729542 247.233024 201.240302 247.233024 199.68768 
+C 247.233024 198.135058 246.616161 196.645818 245.518291 195.547949 
+C 244.420422 194.450079 242.931182 193.833216 241.37856 193.833216 
+C 239.825938 193.833216 238.336698 194.450079 237.238829 195.547949 
+C 236.140959 196.645818 235.524096 198.135058 235.524096 199.68768 
+C 235.524096 201.240302 236.140959 202.729542 237.238829 203.827411 
+C 238.336698 204.925281 239.825938 205.542144 241.37856 205.542144 
+z
+" clip-path="url(#pfd9a0c1818)" style="fill: #dc2626; stroke: #dc2626; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 267.216465 182.589351 
+Q 258.026083 189.443195 249.731947 195.628653 
+" clip-path="url(#pfd9a0c1818)" style="fill: none; stroke: #dc2626; stroke-linecap: round"/>
+    <path d="M 254.134104 194.840612 
+L 249.731947 195.628653 
+L 251.742809 191.634102 
+z
+" clip-path="url(#pfd9a0c1818)" style="fill: #dc2626; stroke: #dc2626; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 153.5616 214.32384 
+L 153.5616 24.05376 
+" clip-path="url(#pfd9a0c1818)" style="fill: none; stroke: #0f172a; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 256.01472 214.32384 
+L 256.01472 24.05376 
+" clip-path="url(#pfd9a0c1818)" style="fill: none; stroke: #0f172a; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 153.5616 119.1888 
+L 256.01472 119.1888 
+" clip-path="url(#pfd9a0c1818)" style="fill: none; stroke: #0f172a; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 171.8568 121.384224 
+L 219.42432 121.384224 
+" clip-path="url(#pfd9a0c1818)" style="fill: none; stroke: #2563eb; stroke-width: 5; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #d97706" x="204.78816" y="137.484" transform="rotate(-0 204.78816 137.484)">WARM ROOM</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(162.020582 169.986472)">interior, few windows,</text>
+    <text style="font-size: 9px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(171.393941 178.533835)">everyone + pets,</text>
+    <text style="font-size: 9px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(165.521441 187.481277)">mattresses on floor,</text>
+    <text style="font-size: 9px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(163.385348 196.02864)">hats + sleeping bags</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #475569" transform="translate(49.719974 41.308613)">Closed-off rooms</text>
+    <text style="font-size: 10px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #475569" transform="translate(61.299661 50.805683)">(doors shut,</text>
+    <text style="font-size: 10px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #475569" transform="translate(52.68638 60.64416)">curtains closed)</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #475569" transform="translate(284.542061 51.14709)">Closed-off</text>
+    <text style="font-size: 10px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #475569" transform="translate(295.850655 60.64416)">room</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #dc2626" transform="translate(188.945426 49.59347)">Kitchen</text>
+    <text style="font-size: 9.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #dc2626" transform="translate(180.762066 58.615687)">(no oven or</text>
+    <text style="font-size: 9.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #dc2626" transform="translate(174.428238 67.96224)">stove for heat)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #2563eb" transform="translate(94.206825 99.202364)">towel along</text>
+    <text style="font-size: 9px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #2563eb" transform="translate(91.702997 108.21168)">the door gap</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #dc2626" transform="translate(270.65088 176.104079)">battery CO alarm</text>
+    <text style="font-size: 9px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #dc2626" transform="translate(270.65088 185.05152)">in the warm room</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #16a34a" transform="translate(43.923021 167.156637)">Sunny windows: open</text>
+    <text style="font-size: 9px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #16a34a" transform="translate(56.517396 176.104079)">curtains by day,</text>
+    <text style="font-size: 9px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #16a34a" transform="translate(61.436458 185.05152)">close at dusk</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pfd9a0c1818">
+   <rect x="7.2" y="7.2" width="365.904" height="221.76"/>
+  </clipPath>
+ </defs>
+</svg>

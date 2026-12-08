@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="431.614062pt" height="213.984pt" viewBox="0 0 431.614062 213.984" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-07T20:14:24.786487</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 213.984 
+L 431.614062 213.984 
+L 431.614062 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 36.514071 177.51168 
+L 138.967191 177.51168 
+L 138.967191 162.87552 
+L 36.514071 162.87552 
+z
+" clip-path="url(#p2a78cf6933)" style="fill: #2563eb; opacity: 0.35; stroke: #2563eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 157.262391 177.51168 
+L 259.715511 177.51168 
+L 259.715511 148.23936 
+L 157.262391 148.23936 
+z
+" clip-path="url(#p2a78cf6933)" style="fill: #2563eb; opacity: 0.35; stroke: #2563eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 278.010711 177.51168 
+L 380.463831 177.51168 
+L 380.463831 118.96704 
+L 278.010711 118.96704 
+z
+" clip-path="url(#p2a78cf6933)" style="fill: #2563eb; opacity: 0.35; stroke: #2563eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 32.855031 177.51168 
+L 398.759031 177.51168 
+" clip-path="url(#p2a78cf6933)" style="fill: none; stroke: #0f172a; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 144.455751 174.396182 
+Q 144.455751 170.196151 144.455751 165.996121 
+" style="fill: none; stroke: #2563eb; stroke-linecap: round"/>
+    <path d="M 146.655751 169.996182 
+L 144.455751 174.396182 
+L 142.255751 169.996182 
+" style="fill: none; stroke: #2563eb; stroke-linecap: round"/>
+    <path d="M 142.255751 170.396121 
+L 144.455751 165.996121 
+L 146.655751 170.396121 
+" style="fill: none; stroke: #2563eb; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #2563eb" x="87.740631" y="155.55744" transform="rotate(-0 87.740631 155.55744)">6 in</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(48.133795 116.974452)">can knock an adult</text>
+    <text style="font-size: 9.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(62.742272 125.996669)">off their feet</text>
+    <text style="font-size: 9.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(47.094733 135.018886)">(fast-moving water)</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 265.204071 174.396182 
+Q 265.204071 162.877288 265.204071 151.358394 
+" style="fill: none; stroke: #2563eb; stroke-linecap: round"/>
+    <path d="M 267.404071 169.996182 
+L 265.204071 174.396182 
+L 263.004071 169.996182 
+" style="fill: none; stroke: #2563eb; stroke-linecap: round"/>
+    <path d="M 263.004071 155.758394 
+L 265.204071 151.358394 
+L 267.404071 155.758394 
+" style="fill: none; stroke: #2563eb; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #2563eb" x="208.488951" y="140.92128" transform="rotate(-0 208.488951 140.92128)">12 in</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(169.415748 111.003517)">can float and carry</text>
+    <text style="font-size: 9.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(173.118522 120.448038)">away a small car</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 385.952391 174.396182 
+Q 385.952391 148.239798 385.952391 122.083415 
+" style="fill: none; stroke: #2563eb; stroke-linecap: round"/>
+    <path d="M 388.152391 169.996182 
+L 385.952391 174.396182 
+L 383.752391 169.996182 
+" style="fill: none; stroke: #2563eb; stroke-linecap: round"/>
+    <path d="M 383.752391 126.483415 
+L 385.952391 122.083415 
+L 388.152391 126.483415 
+" style="fill: none; stroke: #2563eb; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #2563eb" x="329.237271" y="111.64896" transform="rotate(-0 329.237271 111.64896)">about 2 ft</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(285.684967 72.765386)">can carry away most</text>
+    <text style="font-size: 9.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(287.529303 82.209907)">vehicles, incl. SUVs</text>
+    <text style="font-size: 9.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(303.888599 91.232124)">and pickups</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #dc2626" x="215.807031" y="199.46592" transform="rotate(-0 215.807031 199.46592)">Moving water is stronger than it looks, and you can't see the road under it. Turn around.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2a78cf6933">
+   <rect x="32.855031" y="7.2" width="365.904" height="199.584"/>
+  </clipPath>
+ </defs>
+</svg>
