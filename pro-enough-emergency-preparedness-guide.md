@@ -1020,7 +1020,7 @@ Check the **NWS HeatRisk** forecast (§3) and local heat advisories. When HeatRi
 #### Staying cool
 
 - **Air conditioning is the most protective option.** If you don't have it, spend the hottest hours somewhere that does: a **cooling center** (search your city or county, or call 211), library, mall, or a friend's home.
-- **Fans alone aren't enough** when it's very hot. CDC notes that once temperatures are in the high 90s °F, fans may feel nice but won't prevent heat-related illness. Pair them with cool showers or damp cloths, or get to air conditioning.
+- **Fans alone aren't enough** when it's very hot. CDC advises using electric fans only when indoor temperatures are **below 90 °F**—above 90 °F (and especially in the high 90s), blowing hot air across your skin won't prevent heat-related illness and can actually increase your body temperature. Instead, take cool showers or baths, use damp cloths, or get to air conditioning.
 - Close blinds and curtains on sunny windows during the day; open windows at night if it's cooler outside and safe to do so.
 - **Drink water regularly**, before you feel thirsty, unless a doctor has limited your fluids (ask them what to do in heat).
 - Avoid the oven and heavy meals; avoid strenuous activity in the hottest part of the day.
