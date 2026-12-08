@@ -344,7 +344,7 @@ flowchart TD
 |---|---|---|
 | Tornado | Lowest floor, small interior room without windows (bathroom, closet, hallway), or a designated storm shelter | Walls between you and flying debris |
 | Hurricane wind | Interior room away from windows, unless you're in an evacuation zone (then evacuate) | Same idea; surge is a reason to leave |
-| Chemical release | An interior room, windows and doors closed, ventilation off, listen to the radio | Keep outside air out until told it's clear |
+| Chemical release | An **above-ground** interior room (not a basement), windows and doors closed, HVAC and ventilation off, listen to the radio | Keep outside air out; many toxic vapors are heavier than air and sink into basements |
 | Wildfire smoke | A "clean room" with windows closed and an air cleaner (§24) | Filter the air you breathe |
 | Earthquake | Wherever you are: **Drop, Cover, and Hold On**, then check for damage | Most injuries come from falling objects and moving while shaking |
 | Winter outage | One warm room for everyone (§22) | Easier to keep one room warm than a house |
